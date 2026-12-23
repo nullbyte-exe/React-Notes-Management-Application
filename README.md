@@ -1,37 +1,65 @@
-# Notely — React Notes Management App
 
-A responsive notes application built with React, Vite, React Router and browser Local Storage.
+# Notely – React Notes Management Application
+
+A clean, responsive notes management application built with React and Vite. Notely helps users create, organize, search, and manage their personal notes through a simple interface.
+
+## Live Demo
+
+https://nullbyte-exe.github.io/React-Notes-Management-Application/
+
+## GitHub Repository
+
+https://github.com/nullbyte-exe/React-Notes-Management-Application
 
 ## Features
-- Create, read, edit and delete notes
-- Search notes by title or content
-- Filter by All Notes and Favorites
-- Pin important notes
-- Persistent storage using Local Storage
-- Responsive layout for desktop, tablet and mobile
-- Reusable React components and React Hooks
-- Separate Home and About routes
 
-## Run locally
-1. Install [Node.js](https://nodejs.org/).
-2. Open this project folder in VS Code.
-3. Open the terminal and run:
+- Create, edit, and delete notes.
+- Search notes instantly.
+- Mark notes as favorites.
+- Pin important notes.
+- Save notes using browser Local Storage.
+- Responsive user interface.
+- Reusable React components.
+- React Router navigation.
 
-   ```bash
-   npm install
-   npm run dev
-   ```
+## Tech Stack
 
-4. Open the local URL shown by Vite (usually `http://localhost:5173`).
+- React.js
+- JavaScript
+- Vite
+- CSS3
+- React Router DOM
+- Lucide React
+- Browser Local Storage
 
-## Production build
-```bash
-npm run build
-npm run preview
-```
+## Run Locally
 
-## Tech stack
-React.js · Vite · JavaScript · CSS · React Router · Lucide React · Local Storage
+1. Clone the repository:
 
-## GitHub deployment
-Push the project to a GitHub repository. To deploy with GitHub Pages, configure Vite's `base` to your repository name and use a GitHub Pages deployment workflow, or deploy through Vercel/Netlify.
+   `git clone https://github.com/nullbyte-exe/React-Notes-Management-Application.git`
+
+2. Navigate to the project folder:
+
+   `cd React-Notes-Management-Application`
+
+3. Install dependencies:
+
+   `npm install`
+
+4. Start the development server:
+
+   `npm run dev`
+
+## Deployment
+
+Deployed using GitHub Pages with `gh-pages`.
+
+To deploy future updates:
+
+`npm run deploy`
+
+---
+
+**Developed by Soumyabrata Das**
+
+GitHub: https://github.com/nullbyte-exe
